@@ -45,7 +45,7 @@ BibTeX:
 
 Installing from the Ubuntu PPA:
 ----------------------
-On Ubuntu 24.04 LTS (noble), install deml from the author's [Launchpad PPA](https://launchpad.net/~grenaud/+archive/ubuntu/deml):
+On Ubuntu 24.04 LTS (noble) and 26.04 (resolute), install deml from the author's [Launchpad PPA](https://launchpad.net/~grenaud/+archive/ubuntu/deml):
 
     sudo add-apt-repository ppa:grenaud/deml
     sudo apt update
