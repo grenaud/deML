@@ -4,6 +4,7 @@ deML: Maximum likelihood demultiplexing for NGS data
 ==========================================================
 
 [![GitHub release](https://img.shields.io/github/v/release/grenaud/deML)](https://github.com/grenaud/deML/releases/latest)
+[![Ubuntu PPA](https://img.shields.io/badge/Ubuntu%20PPA-grenaud%2Fdeml-E95420.svg?logo=ubuntu&logoColor=white)](https://launchpad.net/~grenaud/+archive/ubuntu/deml)
 [![License](https://img.shields.io/github/license/grenaud/deML)](LICENSE)
 [![DOI](https://img.shields.io/badge/DOI-10.1093%2Fbioinformatics%2Fbtu719-blue.svg)](https://doi.org/10.1093/bioinformatics/btu719)
 
@@ -41,6 +42,16 @@ BibTeX:
 }
 ```
 
+
+Installing from the Ubuntu PPA:
+----------------------
+On Ubuntu 24.04 LTS (noble), install deml from the author's [Launchpad PPA](https://launchpad.net/~grenaud/+archive/ubuntu/deml):
+
+    sudo add-apt-repository ppa:grenaud/deml
+    sudo apt update
+    sudo apt install deml
+
+The package installs the `deML` command.
 
 Downloading:
 ----------------------
